@@ -1,0 +1,8 @@
+id = "comal-snippets"
+name = "Comal Snippets"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "Snippets for Comal."
+repository = "https://github.com/example/comal-snippets"
+snippets = ['./snippets/comal.json']
